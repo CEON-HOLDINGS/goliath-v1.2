@@ -1,0 +1,47 @@
+{
+  "name": "goliath-v1",
+  "productName": "GOLIATH v1.2",
+  "version": "1.2.0",
+  "private": true,
+  "description": "GOLIATH-style desktop dashboard with OpenCode chat, voice commands, hardware monitoring, and webcam gesture control",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:vite\" \"npm:dev:electron\"",
+    "dev:vite": "vite --host 127.0.0.1",
+    "dev:electron": "wait-on http://127.0.0.1:5173 && cross-env ELECTRON_START_URL=http://127.0.0.1:5173 electron .",
+    "build": "vite build",
+    "package:win": "node scripts/package-windows.mjs",
+    "package:linux": "node scripts/package-linux.mjs",
+    "package:linux:deb": "node scripts/package-linux-deb.mjs",
+    "start": "electron .",
+    "postinstall": "node scripts/prepare-assets.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "@opencode/client": "^2.3.2",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/addon-webgl": "^0.19.0",
+    "@xterm/xterm": "^6.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "selfsigned": "^5.5.0",
+    "systeminformation": "^5.33.23",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^45.4.1",
+    "vite": "^7.1.0",
+    "wait-on": "^8.0.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "node-pty@1.1.0": true,
+    "lzma-native@6.0.1": true
+  }
+}

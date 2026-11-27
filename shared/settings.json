@@ -1,0 +1,229 @@
+{
+  "general": {
+    "bootAnimation": true,
+    "scanlines": true,
+    "ambientGlow": true,
+    "showStatusBar": true,
+    "toastDuration": 2200
+  },
+  "layout": {
+    "vitalsWidth": 384,
+    "gestureHeight": 252
+  },
+  "telemetry": {
+    "refreshInterval": 2000,
+    "temperatureUnit": "C",
+    "historyLength": 42,
+    "showCpuTemp": true,
+    "showCpuLoad": true,
+    "showGpu": true,
+    "showRam": true,
+    "showNetwork": true,
+    "showDomains": true,
+    "domains": {
+      "enabled": true,
+      "checkIntervalMs": 60000,
+      "timeoutMs": 5000,
+      "items": []
+    },
+    "tempAlerts": {
+      "enabled": true,
+      "cpu": {
+        "enabled": true,
+        "warning": 75,
+        "critical": 90
+      },
+      "gpu": {
+        "enabled": true,
+        "warning": 75,
+        "critical": 90
+      },
+      "cooldownMs": 30000
+    }
+  },
+  "opencode": {
+    "modelOverride": "",
+    "showReasoning": true,
+    "toolPermissionMode": "prompt"
+  },
+  "permissions": {
+    "camera": true,
+    "microphone": true,
+    "terminal": true,
+    "localFiles": true,
+    "agentTools": true,
+    "remoteControl": true
+  },
+  "agentTools": {
+    "goliathMcp": {
+      "enabled": true,
+      "autoRegister": true
+    }
+  },
+  "projects": {
+    "items": []
+  },
+  "providers": {
+    "activeId": "opencode",
+    "showReasoning": true
+  },
+  "voice": {
+    "enabled": false,
+    "wakeWord": "goliath",
+    "language": "en-US",
+    "sensitivity": 0.75,
+    "wakeSound": true,
+    "requireWakeForCommands": true,
+    "autoSend": true,
+    "vadSilenceMs": 900,
+    "maxCommandSeconds": 10,
+    "showHeaderStatus": true
+  },
+  "tts": {
+    "enabled": true,
+    "provider": "browser",
+    "voiceURI": "",
+    "language": "en-US",
+    "rate": 1,
+    "pitch": 1,
+    "volume": 1,
+    "interrupt": true,
+    "fallback": true,
+    "maxChars": 900,
+    "events": {
+      "chatReplies": true,
+      "actionConfirmations": true,
+      "voiceAcknowledgements": true,
+      "thermalAlerts": false
+    },
+    "puter": {
+      "engine": "neural",
+      "provider": "",
+      "voice": ""
+    },
+    "endpoint": {
+      "url": "",
+      "voice": ""
+    }
+  },
+  "hermes": {
+    "enabled": false,
+    "baseUrl": "http://127.0.0.1:8642/v1",
+    "apiKey": "",
+    "model": "hermes-agent",
+    "systemPrompt": "",
+    "temperature": 0.7,
+    "maxTokens": 2048,
+    "timeout": 120000,
+    "stream": true,
+    "historyLimit": 20,
+    "showReasoning": true
+  },
+  "telegram": {
+    "enabled": false,
+    "botToken": "",
+    "chatId": "",
+    "pollInterval": 3000,
+    "autoReply": true,
+    "timeout": 120000,
+    "statusText": "GOLIATH online · ready"
+  },
+  "gmail": {
+    "clientId": "",
+    "clientSecret": "",
+    "showHeaderStatus": true
+  },
+  "chatMemory": {
+    "enabled": true,
+    "restoreOnLaunch": true,
+    "importOpenCodeHistory": true,
+    "historyLimit": 200,
+    "maxSessions": 30,
+    "maxMessages": 300
+  },
+  "gestures": {
+    "enabled": true,
+    "cameraDeviceId": "",
+    "sensitivity": 1,
+    "airControlByDefault": false,
+    "cooldown": 1100,
+    "stabilityFrames": 5,
+    "enableOpenPalm": true,
+    "enableFist": true,
+    "enablePoint": true,
+    "enablePeace": true,
+    "enableThumbsUp": true,
+    "enablePinch": true,
+    "bindings": {
+      "open-palm": {
+        "action": "overview",
+        "label": "SYSTEM SCAN",
+        "value": "SYSTEM SWEEP COMPLETE · ALL SUBSYSTEMS NOMINAL"
+      },
+      "fist": {
+        "action": "toggle-air",
+        "label": "TOGGLE AIR MODE",
+        "value": ""
+      },
+      "point": {
+        "action": "focus-chat",
+        "label": "FOCUS CONSOLE",
+        "value": ""
+      },
+      "peace": {
+        "action": "next-panel",
+        "label": "CYCLE PANEL",
+        "value": ""
+      },
+      "thumbs-up": {
+        "action": "send-draft",
+        "label": "SEND COMMAND",
+        "value": ""
+      },
+      "pinch": {
+        "action": "pinch",
+        "label": "SELECT / EXECUTE",
+        "value": "SELECTION REGISTERED"
+      }
+    }
+  },
+  "appearance": {
+    "accent": "cyan",
+    "viewMode": "2d",
+    "neuralMotion": true,
+    "compactMode": false,
+    "resolution": "default",
+    "displayId": "primary",
+    "textSize": "medium",
+    "fontScale": 1
+  },
+  "faceId": {
+    "enabled": false,
+    "confidenceThreshold": 0.82,
+    "requireFaceForGestures": false,
+    "showIdentity": true
+  },
+  "terminal": {
+    "enabled": true,
+    "fontSize": 13,
+    "scrollback": 2000,
+    "startDirectory": ""
+  },
+  "remote": {
+    "enabled": true,
+    "port": 8443,
+    "httpEnabled": false,
+    "httpPort": 8080,
+    "host": "0.0.0.0",
+    "sessionHours": 12,
+    "enforcePasswordChange": true
+  },
+  "cloudflare": {
+    "mode": "quick",
+    "hostname": "",
+    "targetHost": "127.0.0.1",
+    "targetPort": 8080,
+    "autoStart": false,
+    "binaryPath": ""
+  }
+}

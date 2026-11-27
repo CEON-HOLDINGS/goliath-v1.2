@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cron_hourly_check",
+    "name": "Hourly System Check",
+    "description": "Triggers the System Check workflow at the top of every hour.",
+    "expression": "0 * * * *",
+    "enabled": false,
+    "action": "workflow",
+    "workflowId": "wf_system_check"
+  },
+  {
+    "id": "cron_weekday_briefing",
+    "name": "Weekday Briefing",
+    "description": "Pushes a morning briefing notification Monday through Friday.",
+    "expression": "0 9 * * 1-5",
+    "enabled": false,
+    "action": "notify",
+    "message": "GOLIATH morning briefing · systems nominal"
+  }
+]

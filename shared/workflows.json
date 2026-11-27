@@ -1,0 +1,69 @@
+[
+  {
+    "id": "wf_system_check",
+    "name": "System Check",
+    "description": "Quick health ping with a console notification.",
+    "enabled": true,
+    "steps": [
+      {
+        "id": "step_notify_start",
+        "type": "notify",
+        "label": "Announce start",
+        "message": "GOLIATH workflow · System Check started"
+      },
+      {
+        "id": "step_command_echo",
+        "type": "command",
+        "label": "Shell ping",
+        "command": "echo GOLIATH systems nominal",
+        "timeout": 10000
+      },
+      {
+        "id": "step_notify_done",
+        "type": "notify",
+        "label": "Announce complete",
+        "message": "GOLIATH workflow · System Check complete"
+      }
+    ]
+  },
+  {
+    "id": "wf_focus_console",
+    "name": "Focus AI Console",
+    "description": "Bring the AI console forward and focus the prompt.",
+    "enabled": true,
+    "steps": [
+      {
+        "id": "step_panel_chat",
+        "type": "panel",
+        "label": "Open AI console",
+        "panel": "chat"
+      },
+      {
+        "id": "step_delay",
+        "type": "delay",
+        "label": "Settle",
+        "duration": 250
+      }
+    ]
+  },
+  {
+    "id": "wf_vitals_scan",
+    "name": "Vitals Scan",
+    "description": "Focus telemetry and report a scan notification.",
+    "enabled": true,
+    "steps": [
+      {
+        "id": "step_panel_vitals",
+        "type": "panel",
+        "label": "Focus vitals",
+        "panel": "vitals"
+      },
+      {
+        "id": "step_notify_vitals",
+        "type": "notify",
+        "label": "Scan notice",
+        "message": "GOLIATH telemetry focus engaged"
+      }
+    ]
+  }
+]

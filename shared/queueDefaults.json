@@ -1,0 +1,8 @@
+{
+  "config": {
+    "paused": false,
+    "concurrency": 1,
+    "maxAttempts": 2
+  },
+  "items": []
+}

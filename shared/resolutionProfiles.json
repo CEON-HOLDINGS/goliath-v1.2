@@ -1,0 +1,44 @@
+{
+  "default": {
+    "label": "Default",
+    "detail": "1500 × 940",
+    "width": 1500,
+    "height": 940,
+    "scale": 1
+  },
+  "fit": {
+    "label": "Fit display",
+    "detail": "Maximize",
+    "width": 0,
+    "height": 0,
+    "scale": 1
+  },
+  "hd": {
+    "label": "HD",
+    "detail": "1366 × 768",
+    "width": 1366,
+    "height": 768,
+    "scale": 0.9
+  },
+  "fhd": {
+    "label": "Full HD",
+    "detail": "1920 × 1080",
+    "width": 1920,
+    "height": 1080,
+    "scale": 1
+  },
+  "qhd": {
+    "label": "Quad HD",
+    "detail": "2560 × 1440",
+    "width": 2560,
+    "height": 1440,
+    "scale": 1.05
+  },
+  "uhd": {
+    "label": "Ultra HD",
+    "detail": "3840 × 2160",
+    "width": 3840,
+    "height": 2160,
+    "scale": 1.1
+  }
+}
